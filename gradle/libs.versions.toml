@@ -1,14 +1,16 @@
 [versions]
 # libraries
+jackson = "3.3.0"
 junit = "4.13.2"
-mockito = "5.18.0"
+mockito = "5.25.0"
 
 # plugins
-changelog = "2.2.1"
-intelliJPlatform = "2.6.0"
-qodana = "2024.3.4"
+changelog = "2.5.0"
+intelliJPlatform = "2.20.1"
+qodana = "2026.3.2"
 
 [libraries]
+jackson = { group = "tools.jackson.core", name = "jackson-databind", version.ref = "jackson" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockito" }
 
