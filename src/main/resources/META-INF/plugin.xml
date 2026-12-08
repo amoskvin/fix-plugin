@@ -8,7 +8,7 @@
     <name>FIX Protocol</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor email="code@netreq.com" url="https://www.netreq.com">Alec Moskvin</vendor>
+    <vendor email="code@netreq.com" url="https://github.com/amoskvin/fix-plugin">Alec Moskvin</vendor>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
@@ -51,7 +51,7 @@
         <highlightUsagesHandlerFactory
                 implementation="com.netreq.fix.plugin.FixHighlightUsagesHandlerFactory"/>
 
-        <colorSettingsPage
+        <colorSettings
                 implementation="com.netreq.fix.plugin.FixColorSettingsPage"/>
 
     </extensions>

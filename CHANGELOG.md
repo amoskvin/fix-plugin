@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Updated compatibility for 2026.3
+
 ## [1.0.2] - 2025-05-31
 
 - Updated compatibility for 2025.2

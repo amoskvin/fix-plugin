@@ -1,10 +1,10 @@
 /*
- * Copyright (C) 2023  Alec Moskvin <code@netreq.com>
+ * Copyright (C) 2023-2026  Alec Moskvin <code@netreq.com>
  * SPDX-License-Identifier: LGPL-3.0-only
  */
 package com.netreq.fix.plugin;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import com.intellij.openapi.components.Service;
 import com.netreq.fix.plugin.psi.FixField;
 
