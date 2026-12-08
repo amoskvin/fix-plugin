@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2023  Alec Moskvin <code@netreq.com>
+ * Copyright (C) 2023-2026  Alec Moskvin <code@netreq.com>
  * SPDX-License-Identifier: LGPL-3.0-only
  */
 package com.netreq.fix.plugin;
@@ -35,7 +35,7 @@ public class FixSyntaxHighlighter extends SyntaxHighlighterBase {
 
     @NotNull
     @Override
-    public TextAttributesKey[] getTokenHighlights(IElementType tokenType) {
+    public TextAttributesKey @NotNull [] getTokenHighlights(IElementType tokenType) {
         if (tokenType.equals(FixTypes.TAG)) {
             return TAG_KEYS;
         }

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2023  Alec Moskvin <code@netreq.com>
+ * Copyright (C) 2023-2026  Alec Moskvin <code@netreq.com>
  * SPDX-License-Identifier: LGPL-3.0-only
  */
 package com.netreq.fix.plugin;
@@ -56,13 +56,13 @@ public class FixColorSettingsPage implements ColorSettingsPage {
 
     @NotNull
     @Override
-    public AttributesDescriptor[] getAttributeDescriptors() {
+    public AttributesDescriptor @NotNull [] getAttributeDescriptors() {
         return DESCRIPTORS;
     }
 
     @NotNull
     @Override
-    public ColorDescriptor[] getColorDescriptors() {
+    public ColorDescriptor @NotNull [] getColorDescriptors() {
         return ColorDescriptor.EMPTY_ARRAY;
     }
 

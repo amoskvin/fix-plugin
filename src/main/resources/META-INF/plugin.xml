@@ -51,7 +51,7 @@
         <highlightUsagesHandlerFactory
                 implementation="com.netreq.fix.plugin.FixHighlightUsagesHandlerFactory"/>
 
-        <colorSettings
+        <colorSettingsPage
                 implementation="com.netreq.fix.plugin.FixColorSettingsPage"/>
 
     </extensions>
