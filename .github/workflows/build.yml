@@ -125,10 +125,6 @@ jobs:
           name: tests-result
           path: ${{ github.workspace }}/build/reports/tests
 
-      # Upload the report to CodeCov
-      - name: Upload Code Coverage Report
-        uses: codecov/codecov-action@v7
-
   # Run Qodana inspections and provide report
   inspectCode:
     name: Inspect code
