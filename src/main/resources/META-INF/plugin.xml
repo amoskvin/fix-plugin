@@ -54,5 +54,8 @@
         <colorSettingsPage
                 implementation="com.netreq.fix.plugin.FixColorSettingsPage"/>
 
+        <errorHandler
+                implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
+
     </extensions>
 </idea-plugin>

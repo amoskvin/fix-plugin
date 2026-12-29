@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Improve error reporting
+
 ## [1.0.4] - 2026-12-09
 
 - Updated compatibility for 2026.3
