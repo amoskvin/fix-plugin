@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-29
+
 - Improve error reporting
 
 ## [1.0.4] - 2026-12-09
@@ -24,7 +26,8 @@
 
 - Initial release!
 
-[Unreleased]: https://github.com/amoskvin/fix-plugin/compare/v1.0.4...HEAD
+[Unreleased]: https://github.com/amoskvin/fix-plugin/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/amoskvin/fix-plugin/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/amoskvin/fix-plugin/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/amoskvin/fix-plugin/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/amoskvin/fix-plugin/compare/v1.0.1...v1.0.2
